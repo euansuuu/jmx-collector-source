@@ -1,0 +1,33 @@
+# Maven
+target/
+*.jar
+!test-lib/*.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Build artifacts
+*.class
+bin/
+build/
+dist/
+
+# Config files with secrets
+*secret*.yaml
+*secret*.yml
+*.keytab
+realm.properties

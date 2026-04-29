@@ -1,0 +1,7 @@
+startDelaySeconds: 0
+hostPort: 9004
+username:
+password:
+ssl: false
+lowercaseOutputName: false
+lowercaseOutputLabelNames: false

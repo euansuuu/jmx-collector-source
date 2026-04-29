@@ -1,0 +1,57 @@
+{
+  "datasource": "Prometheus",
+  "description": "",
+  "fieldConfig": {
+    "defaults": {
+      "custom": {},
+      "thresholds": {
+        "mode": "absolute",
+        "steps": [
+          {
+            "color": "light-green",
+            "value": null
+          },
+          {
+            "color": "green",
+            "value": 1000
+          }
+        ]
+      },
+      "mappings": []
+    },
+    "overrides": []
+  },
+  "gridPos": {
+    "h": 7,
+    "w": 9,
+    "x": 8,
+    "y": 17
+  },
+  "id": 254,
+  "options": {
+    "reduceOptions": {
+      "values": false,
+      "calcs": [
+        "last"
+      ],
+      "fields": ""
+    },
+    "orientation": "horizontal",
+    "displayMode": "lcd",
+    "showUnfilled": true
+  },
+  "pluginVersion": "7.3.4",
+  "targets": [
+    {
+      "expr": "avg by (__name__) ({cluster=\"datacenter\",name=\"FSNamesystemState\",__name__=~\"Hadoop_NameNode_.+DataNodes\"})",
+      "interval": "",
+      "legendFormat": "",
+      "refId": "A"
+    }
+  ],
+  "timeFrom": null,
+  "timeShift": null,
+  "title": "节点数",
+  "transformations": [],
+  "type": "bargauge"
+}

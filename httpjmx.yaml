@@ -1,0 +1,25 @@
+httpTimeout: 10
+httpUrl:
+  - "namenode|http://localhost:50071/jmx"
+  - "datanode|http://localhost:50075/jmx"
+blacklistObjectNames:
+  - "Hadoop:service=NameNode,name=NameNodeInfo|LiveNodes|DeadNodes"
+  - "Hadoop:service=NameNode,name=FSNamesystemState|TopUserOpCounts"
+  - "Hadoop:service=DataNode,name=DataNodeInfo|DatanodeNetworkCounts"
+wightlistObjectNames:
+  - "not use now"
+valueReplace:
+  - "true:1"
+  - "false:0"
+  - "active:1"
+  - "standby:0"
+krbSwitch: 0
+krbPrinciple: "hive/hive@HADOOP.CHINATELECOM.CN"
+krbKeyTab: "/home/hive.keytab"
+krbUseTicketCache: "true"
+krbRenewTGT: "true"
+krbRefreshKrb5Config: "true"
+krbStoreKey: "false"
+krbIsInitiator: "true"
+krbDebug: "true"
+debug: 0
