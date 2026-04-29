@@ -1,0 +1,19 @@
+// 
+// Decompiled by Procyon v0.6.0
+// 
+
+package com.google.common.collect;
+
+import com.google.common.annotations.GwtCompatible;
+import java.util.Iterator;
+
+@GwtCompatible
+public abstract class UnmodifiableIterator<E> implements Iterator<E>
+{
+    protected UnmodifiableIterator() {
+    }
+    
+    public final void remove() {
+        throw new UnsupportedOperationException();
+    }
+}
